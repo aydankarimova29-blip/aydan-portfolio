@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aydan / Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+   
+
+
+    <nav>
+        <h2>✦ Aydan</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">My Skills</a></li>
+            <li><a href="work.html">My work</a></li>
+            <li><a href="contact.html">Contact</a></li>
+    
+            <button id="dark-mode-btn">🌙</button>
+        </ul>
+       </nav>
+
+
+       <!-- Contact Section -->
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Have a question or want to work together? Send me a message!</p>
+    
+    <form id="contact-form"
+    action="https://formspree.io/f/xppdoave"
+    method="post">
+        <div>
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </div>
+    
+    <div>
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+    </div>
+    
+    <div>
+        <label for="subject">Subject</label>
+     <select name="subject" id="subject">
+        <option value="">Choose a subject</option>
+        <option value="project">Project Inquiry</option>
+        <option value="question">General Question</option>
+        <option value="other">Other</option>
+     </select>
+    </div>
+    
+    <div>
+        <label for="message">Your Message</label>
+        <textarea name="message" id="message" placeholder="Write your message" required cols="30" rows="10"></textarea>
+    </div>
+    
+    <div>
+      <label for="privacy">I agree to the privacy policy.</label> 
+       <input type="checkbox" id="privacy" name="privacy">
+    </div>
+    
+    <button type="submit">Send Message</button>
+    
+    <p id="form-status"></p>
+    
+    </form>
+    
+    </form>
+    </section>
+    
+
+<!-- Footer -->
+<footer>
+
+    <div class="footer-brand">
+        <h2>✦ Aydan</h2>
+        <p>Building a beautiful web together ♡</p>
+    </div>
+
+    <div class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">My Skills</a>
+        <a href="work.html">My Work</a>
+        <a href="contact.html">Contact</a>
+
+    </div>
+
+    
+<div class="footer-social">
+    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-linkedin-in"></i>
+    </a>
+
+    <a href="https://wa.me/994503388682" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <a href="https://www.instagram.com/ayd_hub/" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="mailto:azadaydan405@mail.ru">
+        <i class="fa-solid fa-envelope"></i>
+    </a>
+</div>
+
+
+</footer>
+
+
+
+    <script src="script.js"></script>
+
+    </body>
+    </html>
